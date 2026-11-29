@@ -1,0 +1,12 @@
+# NewsBot Intelligence System 2.0
+# ITAI 2373 Final Project
+# API Key Configuration Template
+
+# Optional API credentials for future extensions.
+# Never store actual API keys in GitHub.
+
+HUGGINGFACE_API_KEY=
+OPENAI_API_KEY=
+NEWS_API_KEY=
+
+# These keys are not required for the current notebook implementation.
