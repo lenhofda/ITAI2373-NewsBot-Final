@@ -1,4 +1,4 @@
-# NewsBot Intelligence System 2.0
+# NewsBot Intelligence System 2.00
 # ITAI 2373 Final Project
 # API Key Configuration Template
 
