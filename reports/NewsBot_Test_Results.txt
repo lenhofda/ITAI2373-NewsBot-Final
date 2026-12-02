@@ -1,0 +1,78 @@
+test_category_intent (test_conversation.TestConversation.test_category_intent) ... ok
+test_conversation_memory (test_conversation.TestConversation.test_conversation_memory) ... ok
+test_general_question (test_conversation.TestConversation.test_general_question) ... ok
+test_query_processing (test_conversation.TestConversation.test_query_processing) ... ok
+test_response_generation (test_conversation.TestConversation.test_response_generation) ... ok
+test_search_intent (test_conversation.TestConversation.test_search_intent) ... ok
+test_summary_intent (test_conversation.TestConversation.test_summary_intent) ... ok
+test_translation_intent (test_conversation.TestConversation.test_translation_intent) ... ok
+test_conversation_workflow (test_integration.TestIntegration.test_conversation_workflow) ... ok
+test_preprocessing_to_lda (test_integration.TestIntegration.test_preprocessing_to_lda) ... ok
+test_preprocessing_to_nmf (test_integration.TestIntegration.test_preprocessing_to_nmf) ... ok
+test_article_enhancement (test_language_models.TestLanguageModels.test_article_enhancement) ... ok
+test_empty_related_terms (test_language_models.TestLanguageModels.test_empty_related_terms) ... ok
+test_query_expansion (test_language_models.TestLanguageModels.test_query_expansion) ... ok
+test_summarization (test_language_models.TestLanguageModels.test_summarization) ... ok
+test_article_languages (test_multilingual.TestMultilingual.test_article_languages) ... ok
+test_empty_text (test_multilingual.TestMultilingual.test_empty_text) ... ok
+test_english_detection (test_multilingual.TestMultilingual.test_english_detection) ... ok
+test_similarity (test_multilingual.TestMultilingual.test_similarity) ... ok
+test_spanish_detection (test_multilingual.TestMultilingual.test_spanish_detection) ... ok
+test_translation (test_multilingual.TestMultilingual.test_translation) ... ok
+test_empty_text (test_preprocessing.TestPreprocessing.test_empty_text) ... ok
+test_html_removal (test_preprocessing.TestPreprocessing.test_html_removal) ... ok
+test_lemmatization (test_preprocessing.TestPreprocessing.test_lemmatization) ... ok
+test_lowercase (test_preprocessing.TestPreprocessing.test_lowercase) ... ok
+test_missing_text (test_preprocessing.TestPreprocessing.test_missing_text) ... ok
+test_stopword_removal (test_preprocessing.TestPreprocessing.test_stopword_removal) ... ok
+test_lda (test_topic_modeling.TestTopicModeling.test_lda) ... ok
+test_nmf (test_topic_modeling.TestTopicModeling.test_nmf) ... /usr/local/lib/python3.13/dist-packages/sklearn/decomposition/_nmf.py:133: RuntimeWarning: invalid value encountered in sqrt
+  return np.sqrt(res * 2)
+ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 5.136s
+
+OK
+LDA Topic Modeling Complete!
+Number of articles: 10
+Number of topics: 5
+Topic matrix shape: (10, 5)
+
+NMF Topic 1:
+music, film, entertainment, sport, software, team, tech, markets, politics, football
+
+NMF Topic 2:
+team, sport, football, software, politics, music, tech, markets, government, film
+
+NMF Topic 3:
+tech, software, computer, sport, politics, music, team, markets, government, film
+
+NMF Topic 4:
+politics, election, government, sport, software, team, tech, markets, music, film
+
+NMF Topic 5:
+markets, economy, business, sport, software, team, tech, music, politics, government
+
+NMF Topic Modeling Complete!
+LDA Topic Modeling Complete!
+Number of articles: 10
+Number of topics: 5
+Topic matrix shape: (10, 5)
+
+NMF Topic 1:
+investment, market, business, software, team, music, technology, politics, government, football
+
+NMF Topic 2:
+technology, software, computer, politics, music, market, team, investment, government, football
+
+NMF Topic 3:
+team, football, goal, politics, music, technology, software, investment, market, government
+
+NMF Topic 4:
+music, entertainment, film, software, politics, team, technology, investment, market, goal
+
+NMF Topic 5:
+politics, election, government, software, music, team, technology, investment, market, football
+
+NMF Topic Modeling Complete!
