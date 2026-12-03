@@ -58,7 +58,7 @@ These included pandas, NumPy, scikit-learn, NLTK, spaCy, Hugging Face Transforme
 
 ## Project Results
 
-My topic modeling results showed:
+My project results showed:
 
 - LDA topic label agreement: 90.20%
 - NMF topic label agreement: 90.54%
@@ -66,6 +66,23 @@ My topic modeling results showed:
 - Three conversational interface tests completed successfully
 
 The topic label agreement results measure how closely the discovered topics matched the news categories in my evaluation. They do not represent the overall accuracy of NewsBot.
+
+## Automated Testing
+
+I created automated tests to check the individual parts of NewsBot and how they work together.
+
+The tests covered:
+
+- Text preprocessing
+- Topic modeling
+- Language models
+- Multilingual processing
+- Conversational responses
+- Integration testing
+
+All 29 automated tests passed successfully.
+
+The testing results are available in the reports folder.
 
 ## GitHub Repository Organization
 
@@ -84,8 +101,16 @@ I organized my GitHub repository into folders to make the project easier to foll
 - `docs/` – Technical documentation
 - `reports/` – Project reports
 
-The main project code is in my Google Colab notebook. I have also started organizing the code into separate Python files in GitHub.
+The main project code is in my Google Colab notebook. I also organized the main components into separate Python files in GitHub.
 
+## Project Documentation
+
+- [Technical Documentation](docs/FP_TechnicalDoc_DianeLenhoff_ITAI2373.pdf)
+- [Executive Summary](reports/NewsBot_Executive_Summary.pdf)
+- [Automated Testing Results](reports/NewsBot_Test_Results.txt)
+- [Testing Instructions](tests/README.md)
+- [Software Requirements](requirements.txt)
+  
 ## How to Run the Project
 
 1. Open the NewsBot notebook from the `notebooks` folder in Google Colab.
@@ -98,11 +123,11 @@ The main project code is in my Google Colab notebook. I have also started organi
 
 One challenge was bringing together the different NLP techniques into one system. Each module worked on a different part of the problem, and I needed to understand how they could work together.
 
-The project is still a prototype. Some summarization and translation examples use a selected article rather than automatically following every user search. The separate Python modules also need additional testing.
+The project is still a prototype. Some summarization and translation examples use a selected article rather than automatically following every user search. 
 
 ## Future Improvements
 
-If I continued developing NewsBot, I would focus on connecting all the features more completely, improving the conversational interface, adding automated testing, and making the system easier for someone else to use.
+If I continued developing NewsBot, I would focus on connecting all the features more completely, improving the conversational interface, expNSING automated testing, and making the system easier for someone else to use.
 
 ## Conclusion
 
