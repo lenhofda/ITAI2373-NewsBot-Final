@@ -1,4 +1,5 @@
 # NewsBot Technical Documentation
+[Final Technical Documentation (PDF)](FP_TechnicalDoc_DianeLenhoff_ITAI2373.pdf)
 ## Project Overview
 
 For my ITAI 2373 final project, I expanded the NewsBot Intelligence System from my midterm. I used Python and Google Colab to build and test additional natural language processing (NLP) features using the BBC News dataset.
@@ -47,7 +48,7 @@ The project uses the BBC News dataset.
 
 I cleaned and prepared article text before applying NLP methods. The preprocessing included removing unnecessary characters, tokenizing words, removing stopwords, and lemmatizing text.
 
-The preprocessing functions are also being organized into the `src/data_processing/` folder.
+The preprocessing functions are organized in the src/data_processing/ folder.
 
 ## Software and Dependencies
 
@@ -77,9 +78,7 @@ The Google Colab notebook is currently the primary implementation of NewsBot.
 
 ## Configuration
 
-The project uses model settings defined within the Colab notebook, including the number of topics and other parameters.
-
-The repository contains a `config/` folder for organizing configuration files as the project develops.
+I created a configuration folder in GitHub to organize the project settings, including the models and languages used in NewsBot.
 
 ## Main Functions and Components
 
@@ -93,7 +92,7 @@ The project includes the following functions and components:
 - SentenceTransformers – Creates embeddings for semantic search.
 - MarianMT – Translates English text into Spanish.
 
-The first four functions have also been organized into separate Python source files. The language model and conversational components are primarily demonstrated in the notebook.
+The main functions and components have been organized into separate Python source files in GitHub. The Google Colab notebook remains the main working version of NewsBot.
 
 ## Testing and Evaluation
 
@@ -105,19 +104,25 @@ The multilingual embedding comparison produced a cosine similarity of 0.8928 in 
 
 Three conversational interface functional tests completed successfully.
 
+I also created automated tests to check the individual parts of NewsBot and how they work together. All 29 automated tests passed with no failures or errors.
+
+[Automated Testing Results](../reports/NewsBot_Test_Results.txt)
+
+[Testing Instructions](../tests/README.md)
+
 ## Challenges and Limitations
 
 One challenge was integrating different NLP methods into one project. Each module had its own requirements, and combining them required additional testing.
 
 NewsBot is currently a prototype. Some summarization and translation demonstrations use a predefined article rather than automatically using the article selected by a user.
 
-The separate Python source modules also require additional development and testing before they can operate as a complete standalone application.
+The project would require further development before it could operate as a complete standalone application.
 
 ## Future Improvements
 
 I would like to improve the integration between search, summarization, translation, and the conversational interface.
 
-Other improvements include automated testing, more language support, better configuration management, and a user-friendly interface.
+Other improvements include expanding automated testing, more language support, better configuration management, and a user-friendly interface.
 
 ## Conclusion
 
