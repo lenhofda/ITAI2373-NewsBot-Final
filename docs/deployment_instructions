@@ -1,0 +1,24 @@
+# Deployment Instructions
+
+NewsBot Intelligence System 2.0 is an academic prototype developed using Python and Google Colab.
+
+## How to Run NewsBot
+
+1. Open the final notebook in Google Colab.
+2. Run the software installation and setup cells.
+3. Make the BBC News dataset available to the notebook.
+4. Run the notebook cells in order.
+5. Review the results for Modules 9–12.
+
+[Open NewsBot in Google Colab](https://colab.research.google.com/github/lenhofda/ITAI2373-NewsBot-Final/blob/main/notebooks/Final_NewsBot_Intelligence_System_Diane_Lenhoff.ipynb)
+
+## Additional Resources
+
+- [Software Requirements](../requirements.txt)
+- [Technical Documentation](FP_TechnicalDoc_DianeLenhoff_ITAI2373.pdf)
+- [Testing Instructions](../tests/README.md)
+- [Automated Testing Results](../reports/NewsBot_Test_Results.txt)
+
+## Deployment Status
+
+NewsBot currently runs in Google Colab and has not been deployed as a standalone web application.
