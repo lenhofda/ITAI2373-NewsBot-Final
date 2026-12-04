@@ -104,9 +104,12 @@ I organized my GitHub repository into folders to make the project easier to foll
 The main project code is in my Google Colab notebook. I also organized the main components into separate Python files in GitHub.
 
 ## Project Documentation
+## Project Documentation
 
 - [Technical Documentation](docs/FP_TechnicalDoc_DianeLenhoff_ITAI2373.pdf)
-- [Executive Summary](reports/NewsBot_Executive_Summary.pdf)
+- [Executive Summary](reports/FP_ExecutiveSummary_DianeLenhoff_ITAI2373.pdf)
+- [PowerPoint Presentation](reports/FP_Presentation_DianeLenhoff_ITAI2373.pptx)
+- [Reflective Journal](reports/FP_ReflectiveJournal_DianeLenhoff_ITAI2373.pdf)
 - [Automated Testing Results](reports/NewsBot_Test_Results.txt)
 - [Testing Instructions](tests/README.md)
 - [Software Requirements](requirements.txt)
