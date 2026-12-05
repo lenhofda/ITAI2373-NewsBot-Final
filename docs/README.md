@@ -127,3 +127,10 @@ Other improvements include expanding automated testing, more language support, b
 ## Conclusion
 
 This project helped me understand how several NLP methods can work together to analyze news articles. It also gave me experience organizing a larger Python project and documenting the work in GitHub.
+
+## Additional Project Documentation
+
+- [Individual Contributions](individual_contributions.md)
+- [Deployment Instructions](deployment_instructions.md)
+- [Reflective Journal](../reports/FP_ReflectiveJournal_DianeLenhoff_ITAI2373.pdf)
+- [PowerPoint Presentation](../reports/FP_Presentation_DianeLenhoff_ITAI2373.pptx)
